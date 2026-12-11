@@ -34,4 +34,4 @@ jobs:
           username: ${{ secrets.DOCKER_HUB_USERNAME }}
           password: ${{ secrets.DOCKER_HUB_PASSWORD}}
       - name: 2. Pousser l'mage sur docker hub avec des identifiant corrects
-        run: docker push api:v1
+        run: docker push youssifnazega/api:v1
