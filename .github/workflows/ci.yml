@@ -1,0 +1,19 @@
+on:
+  push:
+    branches: ['main']
+
+jobs:
+  exple_job:
+    runs-on: ubuntu-slim
+    steps:
+    - name: Example
+      run: echo "My Ci"
+    - name: Show ip
+      run: ip a 
+
+  test_api: 
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v4
+      - name: "Test api endpoint"
+        run: node test.js
