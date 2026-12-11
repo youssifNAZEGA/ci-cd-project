@@ -1,0 +1,23 @@
+{
+  "name": "ci-cd-project",
+  "version": "1.0.0",
+  "description": "CI-CD Project for application in a lessons",
+  "homepage": "https://github.com/youssifNAZEGA/ci-cd-project#readme",
+  "bugs": {
+    "url": "https://github.com/youssifNAZEGA/ci-cd-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/youssifNAZEGA/ci-cd-project.git"
+  },
+  "license": "ISC",
+  "author": "Youssif",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run dev"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
