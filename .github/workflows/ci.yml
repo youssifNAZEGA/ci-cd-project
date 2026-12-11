@@ -20,11 +20,13 @@ jobs:
       
     
   # Construire l'image
-  build_docker_image:
+  build_docker_image_and_push_to_docker_hub:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Vérifier la validaté du dockerfile
         run: docker build --check .
       - name: Construire l'image docker
-        run: docker build -t api:v1
+        run: docker build -t api:v1 .
+      - name:  Pousser l'mage sur docker hub
+        run: docker push api:v1
